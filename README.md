@@ -6,7 +6,7 @@ Lab 3 of the Computational Intelligence course at Politecnico di Torino (2026): 
 
 Each child has 20 yes/no features. The children stand in a circle, so the last child is next to the first one. The goal is to order them so that neighbours are as different as possible. The difference between two children is the Hamming distance, the number of features that differ.
 
-The score adds up the differences between neighbours and counts each pair twice, as in the course code. With 30 children and 20 features the highest possible score is 1200.
+The score adds up the differences between neighbours and counts each pair twice. With 30 children and 20 features the highest possible score is 1200.
 
 ## What the notebook does
 
@@ -26,9 +26,9 @@ The score adds up the differences between neighbours and counts each pair twice,
 
 Children are compared by `id()`, so the hill-climbing results change a little every time the notebook is run.
 
-## Change to the class code
+## Circle direction
 
-`normalize` keeps a single direction for a circle and its reverse. The version from class compared the first child with the second, which does not always pick the same direction. This version compares the first child with the last one.
+A circle read clockwise or counterclockwise is the same circle, so `normalize` compares the first child with the last one and always keeps one direction.
 
 ## Running it
 
